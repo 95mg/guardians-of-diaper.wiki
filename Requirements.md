@@ -22,6 +22,7 @@
 
 # Advanced
 ### Front-End
+ - 자주 가는 장소 즐겨찾기
  - 비밀번호 찾기 기능
  - 이메일 인증 기능
 ### Back-End    
