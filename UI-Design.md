@@ -1,4 +1,4 @@
-:paperclip:  [a-diaper-protector UI 보러가기](https://www.figma.com/community/file/1044204949504386299/a-diaper-protector-UI)
+:paperclip:  [guadians-of-diaper UI 보러가기](https://www.figma.com/community/file/1044204949504386299/a-diaper-protector-UI)
 
 
 
